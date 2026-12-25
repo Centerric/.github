@@ -1,3 +1,12 @@
+<a href="https://centerric.com/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Centerric/.github/main/profile/centerric-dark-still.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Centerric/.github/main/profile/centerric-light-still.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Centerric/.github/main/profile/centerric-dark.gif">
+    <img width="100%" alt="Centerric · Independent software studio in Egypt" src="https://raw.githubusercontent.com/Centerric/.github/main/profile/centerric-light.gif">
+  </picture>
+</a>
+
 <p align="right"><a href="https://github.com/Centerric">English</a></p>
 
 <h1 dir="rtl">عن Centerric</h1>
