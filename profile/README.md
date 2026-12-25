@@ -7,28 +7,34 @@
   </picture>
 </a>
 
-[Website](https://centerric.com/) &nbsp;·&nbsp; [App support](mailto:support@centerric.com) &nbsp;·&nbsp; [Contact](https://centerric.com/contact) &nbsp;·&nbsp; [العربية](https://github.com/Centerric/.github/blob/main/profile/README.ar.md)
+[centerric.com](https://centerric.com/) &nbsp;·&nbsp; [FAQ](https://centerric.com/faq) &nbsp;·&nbsp; [العربية](https://github.com/Centerric/.github/blob/main/profile/README.ar.md)
 
 ## Android apps
 
 ### <img src="https://raw.githubusercontent.com/Centerric/.github/main/profile/lahzy.png" width="36" align="middle" alt=""> &nbsp; [Lahzy · لحظي](https://centerric.com/products#lahzy)
 
-Compare Egyptian jewelers’ prices for 18K, 21K and 24K gold with Lahzy’s fair value estimates. Track silver prices, compare bank exchange rates and set alerts for the prices you follow.
+**Available on Google Play** &nbsp;·&nbsp; Arabic and English
 
-**My Vault** keeps your purchase records on your device. [How storage works](https://centerric.com/privacy#vault)
+Lahzy tracks gold and silver prices in Egypt and compares exchange rates across banks. For 18K, 21K and 24K gold, it shows the local price alongside a fair value estimate based on the global gold price and the USD/EGP exchange rate.
 
-**[Download on Google Play](https://play.google.com/store/apps/details?id=com.centerric.celeritas)**
+You can set price alerts, calculate the total cost including the jeweler’s fee, and save receipts in **My Vault**. Your purchase history stays on your device.
+
+[Download Lahzy](https://play.google.com/store/apps/details?id=com.centerric.celeritas) &nbsp;·&nbsp; [How My Vault stores your data](https://centerric.com/privacy#vault)
 
 ### <img src="https://raw.githubusercontent.com/Centerric/.github/main/profile/durar.png" width="36" align="middle" alt=""> &nbsp; [Durar · درر](https://centerric.com/products#durar)
 
-Durar highlights selected words in the Quran and explains their meaning in a floating panel. The full verse stays visible as you read.
+**In development** &nbsp;·&nbsp; Flutter for Android
 
-**In development** &nbsp;·&nbsp; [About Durar](https://centerric.com/products#durar)
+Durar highlights selected words in the Quran and explains them in a floating panel. Readers can check a meaning without leaving the verse.
 
-## Public code
+## Public repositories
 
-The Android apps are developed privately. You can explore our earlier web projects here.
+We publish selected web projects here. The Android source code remains private.
 
-- **[LObserver](https://github.com/Centerric/lobserver-client)** — A running calculator with [separate estimates for treadmill and outdoor runs](https://github.com/Centerric/lobserver-client/blob/main/src/utils/calculation.ts).
-- **[ContentERP](https://github.com/Centerric/cerp-chrome-extension)** — A Chrome extension that lets editors [track time](https://github.com/Centerric/cerp-chrome-extension/blob/main/scripts/timetracking.js) as they work.
-- **[CSS loading animations](https://github.com/Centerric/css3-loading-animations-collection)** — Two examples using bouncing circles and moving stripes.
+- **[LObserver](https://github.com/Centerric/lobserver-client)** uses TypeScript to [estimate calories burned](https://github.com/Centerric/lobserver-client/blob/main/src/utils/calculation.ts) on treadmill and outdoor runs.
+- **[ContentERP](https://github.com/Centerric/cerp-chrome-extension)** lets editors [track work sessions](https://github.com/Centerric/cerp-chrome-extension/blob/main/scripts/timetracking.js) from a Chrome extension.
+- The **[CSS animation collection](https://github.com/Centerric/css3-loading-animations-collection)** shows how to build loading indicators with bouncing circles and moving stripes.
+
+## Contact
+
+For app support, email [support@centerric.com](mailto:support@centerric.com) with the app name, your Android version and what happened. For general inquiries, [contact the studio](https://centerric.com/contact).
