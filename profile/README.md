@@ -1,37 +1,34 @@
-![Centerric — Independent software studio in Egypt](https://raw.githubusercontent.com/Centerric/.github/main/profile/header.svg)
+<a href="https://centerric.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Centerric/.github/main/profile/centerric-dark.png">
+    <img width="100%" alt="Centerric · Independent software studio in Egypt" src="https://raw.githubusercontent.com/Centerric/.github/main/profile/centerric-light.png">
+  </picture>
+</a>
 
-We design, build and maintain mobile apps in Egypt. Each starts with a question someone asks every day, from “What’s the price of gold today?” to “What does this word mean in this verse?”
+[Website](https://centerric.com/) &nbsp;·&nbsp; [App support](mailto:support@centerric.com) &nbsp;·&nbsp; [Contact the studio](https://centerric.com/contact) &nbsp;·&nbsp; [العربية](https://github.com/Centerric/.github/blob/main/profile/README.ar.md)
 
-[Our studio](https://centerric.com/about) · [Products](https://centerric.com/products) · [Contact us](https://centerric.com/contact)
+## Android apps
 
-## Our apps
+### <img src="https://raw.githubusercontent.com/Centerric/.github/main/profile/lahzy.png" width="36" align="middle" alt=""> &nbsp; Lahzy &nbsp;·&nbsp; لحظي
 
-<img align="left" alt="" width="72" src="https://raw.githubusercontent.com/Centerric/.github/main/profile/lahzy.png">
+Lahzy shows local gold prices in Egypt alongside a calculated fair value for 18K, 21K and 24K gold. It also tracks silver prices and compares exchange rates across Egyptian banks.
 
-### [Lahzy · لحظي](https://centerric.com/products#lahzy)
+You can set price alerts and record purchases in **My Vault**. Those records stay on your device.
 
-**Available on Android** · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.centerric.celeritas)
+[Download on Google Play](https://play.google.com/store/apps/details?id=com.centerric.celeritas) &nbsp;·&nbsp; [How My Vault stores data](https://centerric.com/privacy#vault)
 
-Compare gold and silver prices in Egypt, check exchange rates across banks and set price alerts. My Vault keeps a record of your holdings on your device.
+### <img src="https://raw.githubusercontent.com/Centerric/.github/main/profile/durar.png" width="36" align="middle" alt=""> &nbsp; Durar &nbsp;·&nbsp; درر
 
-<br clear="left">
+Durar explains selected words in the Quran. A floating panel shows the meaning of a highlighted word while the full verse stays in view.
 
-<img align="left" alt="" width="72" src="https://raw.githubusercontent.com/Centerric/.github/main/profile/durar.png">
+**In development** &nbsp;·&nbsp; [About Durar](https://centerric.com/products#durar)
 
-### [Durar · درر](https://centerric.com/products#durar)
+## Public code
 
-**In development for Android** · Built with Flutter
+Our public repositories cover earlier web projects. The Android apps are developed privately.
 
-Durar highlights selected words in Quranic verses and shows their meanings in a floating window. Readers can look up a word without losing their place.
-
-<br clear="left">
-
-## Public web projects
-
-These repositories showcase earlier work from the studio. The mobile apps are developed separately.
-
-- [LObserver](https://github.com/Centerric/lobserver-client) — A running calorie calculator built with Next.js and TypeScript.
-- [ContentERP](https://github.com/Centerric/cerp-chrome-extension) — A Chrome extension for managing content and tracking time.
-- [CSS loading animations](https://github.com/Centerric/css3-loading-animations-collection) — Small examples of bouncing circles and animated stripes.
-
-For app support or feedback, [contact the studio](https://centerric.com/contact).
+| Project | Implementation |
+| --- | --- |
+| [LObserver](https://github.com/Centerric/lobserver-client) | [TypeScript calculations](https://github.com/Centerric/lobserver-client/blob/main/src/utils/calculation.ts) for estimating energy use on treadmill and outdoor runs. |
+| [ContentERP](https://github.com/Centerric/cerp-chrome-extension) | [Time tracking](https://github.com/Centerric/cerp-chrome-extension/blob/main/scripts/timetracking.js) in a Chrome extension for content editors. |
+| [CSS animations](https://github.com/Centerric/css3-loading-animations-collection) | Two loading indicators built with CSS, using bouncing circles and moving stripes. |
